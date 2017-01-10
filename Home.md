@@ -3,4 +3,13 @@ This is the DBSCAN algorithm for cluster detection. It essentially classifies al
 
 Furthermore, points that are not noise are also separated in to different clusters based on reachability/linkage.
 
-This code is implementation of the paper: Martin Ester, Hans-Peter Kreigel, jorg Sander, Xiaowei Xu, " A Density-Based Algorithm for Discovering Clusters in Large Spatial Databases with Noise", Proceedings of 2nd International Conference on Knowledge Discovery and Data Mining, 1996
+This code is implementation of the paper: Martin Ester, Hans-Peter Kreigel, jorg Sander, Xiaowei Xu, " A Density-Based Algorithm for Discovering Clusters in Large Spatial Databases with Noise", Proceedings of 2nd International Conference on Knowledge Discovery and Data Mining, 1996.
+
+The script 'Test_DBSCAN.m' uses the 'test1.txt' dataset for the cluster analysis.
+
+Raw Data:
+
+
+
+
+

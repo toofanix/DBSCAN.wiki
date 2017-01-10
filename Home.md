@@ -8,6 +8,7 @@ This code is implementation of the paper: Martin Ester, Hans-Peter Kreigel, jorg
 The script 'Test_DBSCAN.m' uses the 'test1.txt' dataset for the cluster analysis.
 
 Raw Data:
+![Raw_data](https://github.com/toofanix/DBSCAN/blob/master/Raw_data.png)
 
 
 

@@ -24,6 +24,8 @@ Image after removing the noise:
 Here is an example of the cluster selected by DBSCAN:
 ![Example_cluster](https://github.com/toofanix/DBSCAN/blob/master/Excample_cluster_DBSCAN.png)
 
+One of the main advantages is that unlike K-Means you don't have to know numbers of clusters beforehand.
+
 
 
 

@@ -10,6 +10,19 @@ The script 'Test_DBSCAN.m' uses the 'test1.txt' dataset for the cluster analysis
 Raw Data:
 ![Raw_data](https://github.com/toofanix/DBSCAN/blob/master/Raw_data.png)
 
+In the script I have used k = 50 and eps = 0.26. One has to be careful while selecting these parameters.
+DBSCAN is not very flexible in the sense that if the clusters varied too much in size or density, then the algorithm may mis-classify the clusters. In such cases, HDBSCAN or OPTICS algorithms can be used, as they are more flexible.
+
+In my case, for the current example my clusters do not vary too much in terms of local density and hence DBSCAN works well.
+
+Classification of point based on DBSCAN:
+![Overall_image_with_noise](https://github.com/toofanix/DBSCAN/blob/master/Overall_DBSCAN.png)
+
+Image after removing the noise:
+![After_removing_noise](https://github.com/toofanix/DBSCAN/blob/master/Cluster_DBSCAN.png)
+
+Here is an example of the cluster selected by DBSCAN:
+![Example_cluster](https://github.com/toofanix/DBSCAN/blob/master/Excample_cluster_DBSCAN.png)
 
 
 

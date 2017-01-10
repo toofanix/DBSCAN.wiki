@@ -15,7 +15,7 @@ DBSCAN is not very flexible in the sense that if the clusters varied too much in
 
 In my case, for the current example my clusters do not vary too much in terms of local density and hence DBSCAN works well.
 
-Classification of point based on DBSCAN:
+Classification of points based on DBSCAN:
 ![Overall_image_with_noise](https://github.com/toofanix/DBSCAN/blob/master/Overall_DBSCAN.png)
 
 Image after removing the noise:
